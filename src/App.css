@@ -1,0 +1,142 @@
+.app-shell {
+  min-height: 100vh;
+  padding: 32px 16px;
+  background:
+    radial-gradient(circle at top, rgba(36, 123, 160, 0.22), transparent 32%),
+    linear-gradient(180deg, #f7fbff 0%, #eef4f8 100%);
+}
+
+.app-card {
+  width: min(1100px, 100%);
+  margin: 0 auto;
+  padding: 28px;
+  border-radius: 24px;
+  background: rgba(255, 255, 255, 0.88);
+  box-shadow: 0 20px 60px rgba(18, 38, 63, 0.12);
+  backdrop-filter: blur(8px);
+}
+
+.eyebrow {
+  margin: 0 0 8px;
+  color: #247ba0;
+  font-size: 0.8rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.app-card h1 {
+  margin: 0;
+  color: #102a43;
+}
+
+.subtitle {
+  margin: 12px 0 20px;
+  color: #486581;
+}
+
+.subtitle code {
+  word-break: break-all;
+}
+
+.status-row {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 20px;
+  color: #334e68;
+  font-weight: 600;
+}
+
+.message {
+  margin: 24px 0;
+  color: #102a43;
+  font-weight: 600;
+}
+
+.message.error {
+  color: #c81e1e;
+}
+
+.product-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 18px;
+}
+
+.product-card {
+  overflow: hidden;
+  border: 1px solid #d9e2ec;
+  border-radius: 18px;
+  background: #fff;
+}
+
+.product-image {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+  background: #f0f4f8;
+}
+
+.product-content {
+  padding: 16px;
+}
+
+.product-content h2 {
+  margin: 0 0 10px;
+  font-size: 1.05rem;
+  color: #102a43;
+}
+
+.product-content p {
+  margin: 0 0 14px;
+  color: #52606d;
+  line-height: 1.5;
+}
+
+.product-meta {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  color: #1f3a56;
+  font-weight: 700;
+}
+
+.pagination {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  justify-content: center;
+  margin-top: 28px;
+}
+
+.pagination button {
+  min-width: 42px;
+  padding: 10px 14px;
+  border: none;
+  border-radius: 999px;
+  background: #d9e2ec;
+  color: #102a43;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.pagination button.active {
+  background: #247ba0;
+  color: #fff;
+}
+
+.pagination button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+@media (max-width: 640px) {
+  .app-card {
+    padding: 20px;
+  }
+
+  .status-row {
+    flex-direction: column;
+  }
+}
